@@ -10,7 +10,7 @@
 | :--: | --- | --- |
 | 1 | Метод ближайших соседей (KNN) | [lab1_knn.ipynb](lab1_knn.ipynb) |
 | 2 | Логистическая и линейная регрессии | [lab2_regression.ipynb](lab2_regression.ipynb) |
-| 3 | Дерево решений | [lab3_decision_tree.ipynb](lab3_decision_tree.ipynb) |
+| 3 | Решающее дерево | [lab3_decision_tree.ipynb](lab3_decision_tree.ipynb) |
 | 4 | Random Forest | [lab4_random_forest.ipynb](lab4_random_forest.ipynb) |
 | 5 | Градиентный бустинг | [lab5_gradient_boosting.ipynb](lab5_gradient_boosting.ipynb) |
 
